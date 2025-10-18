@@ -1,0 +1,12 @@
+# ninja log v6
+8	381	7824778984436577	exercise06_autogen/timestamp	3a57e41086aeca12
+8	381	7824778984436577	exercise06_autogen/mocs_compilation.cpp	3a57e41086aeca12
+8	381	7824778984436577	C:/Users/FPTSHOP/OneDrive/Documents/exercise06/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/exercise06_autogen/timestamp	3a57e41086aeca12
+8	381	7824778984436577	C:/Users/FPTSHOP/OneDrive/Documents/exercise06/build/Desktop_Qt_6_9_3_MinGW_64_bit-Debug/exercise06_autogen/mocs_compilation.cpp	3a57e41086aeca12
+385	577	7824778985254234	CMakeFiles/exercise06.dir/exercise06_autogen/mocs_compilation.cpp.obj	fb248110b155c429
+389	3602	7824778985292678	CMakeFiles/exercise06.dir/main.cpp.obj	565f337932bd5db9
+394	3636	7824778985354087	CMakeFiles/exercise06.dir/employee.cpp.obj	3757e4299ca90df
+410	3709	7824778985502568	CMakeFiles/exercise06.dir/productionworker.cpp.obj	6b4b2ddcf7f1f9c5
+405	3722	7824778985454313	CMakeFiles/exercise06.dir/probationerstaff.cpp.obj	c087653a34ea2fd1
+400	3727	7824778985394164	CMakeFiles/exercise06.dir/administrativestaff.cpp.obj	fc8c90f06e830157
+3727	4011	7824779018682345	exercise06.exe	883aa892912cb4a4
