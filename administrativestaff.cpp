@@ -1,36 +1,34 @@
-#include "administrativestaff.h"
-#include <QDebug>
+#include "AdministrativeStaff.h"
+#include <iostream>
+using namespace std;
 
-AdministrativeStaff::AdministrativeStaff(int id, QString last_name, QString first_name, int year_of_birth,
-                                         QString address, QString phone, QString job, QString department,
-                                         double salary, double allowance, QString seniority)
-    : Employee(id, last_name, first_name, year_of_birth, address, phone, job, department, salary, allowance),
-    seniority(seniority)
-{
+
+AdministrativeStaff::AdministrativeStaff() : Employee() {
+    seniority = 0;
 }
 
-QString AdministrativeStaff::getSeniority() const
-{
-    return seniority;
-}
-
-void AdministrativeStaff::setSeniority(QString seniority)
-{
+AdministrativeStaff::AdministrativeStaff(int id,
+                                         char* lastName,
+                                         char* firstName,
+                                         int yob,
+                                         char* addr,
+                                         char* ph,
+                                         char* job,
+                                         char* dept,
+                                         double salary,
+                                         double allowance,
+                                         float seniority)
+    : Employee(id, lastName, firstName, yob, addr, ph, job, dept, salary, allowance) {
     this->seniority = seniority;
 }
 
-void AdministrativeStaff::print()
-{
-    qDebug() << "--- Nhan vien hanh chanh ---";
-    qDebug() << "Ma:" << id;
-    qDebug() << "Ho ten:" << last_name << first_name;
-    qDebug() << "Nam sinh:" << year_of_birth;
-    qDebug() << "Dia chi:" << address;
-    qDebug() << "So dien thoai:" << phone;
-    qDebug() << "Nghe nghiep:" << job;
-    qDebug() << "Don vi:" << department;
-    qDebug() << "Luong:" << salary;
-    qDebug() << "Phu cap:" << allowance;
-    qDebug() << "Tham nien:" << seniority;
-    qDebug() << "---------------------------";
+
+void AdministrativeStaff::setSeniority(float s) { seniority = s; }
+float AdministrativeStaff::getSeniority() { return seniority; }
+
+void AdministrativeStaff::print() {
+    cout << " NHAN VIEN HANH CHINH " << endl;
+    Employee::print();
+    cout << "Tham nien: " << seniority << " nam" << endl;
+    cout << "-----------------------------" << endl;
 }

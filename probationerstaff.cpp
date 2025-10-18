@@ -1,36 +1,35 @@
-#include "probationerstaff.h"
-#include <QDebug>
+#include "ProbationerStaff.h"
+#include <iostream>
+using namespace std;
 
-ProbationerStaff::ProbationerStaff(int id, QString last_name, QString first_name, int year_of_birth,
-                                   QString address, QString phone, QString job, QString department,
-                                   double salary, double allowance, float probation)
-    : Employee(id, last_name, first_name, year_of_birth, address, phone, job, department, salary, allowance),
-    probation(probation)
-{
+
+ProbationerStaff::ProbationerStaff() : Employee() {
+    probation = 0;
 }
 
-float ProbationerStaff::getProbation() const
-{
-    return probation;
-}
-
-void ProbationerStaff::setProbation(float probation)
-{
+ProbationerStaff::ProbationerStaff(int id,
+                                   char* lastName,
+                                   char* firstName,
+                                   int yob,
+                                   char* addr,
+                                   char* ph,
+                                   char* job,
+                                   char* dept,
+                                   double salary,
+                                   double allowance,
+                                   float probation)
+    : Employee(id, lastName, firstName, yob, addr, ph, job, dept, salary, allowance) {
     this->probation = probation;
 }
 
-void ProbationerStaff::print()
-{
-    qDebug() << "--- Nhan vien tap su ---";
-    qDebug() << "Ma:" << id;
-    qDebug() << "Ho ten:" << last_name << first_name;
-    qDebug() << "Nam sinh:" << year_of_birth;
-    qDebug() << "Dia chi:" << address;
-    qDebug() << "So dien thoai:" << phone;
-    qDebug() << "Nghe nghiep:" << job;
-    qDebug() << "Don vi:" << department;
-    qDebug() << "Luong:" << salary;
-    qDebug() << "Phu cap:" << allowance;
-    qDebug() << "Thoi gian tap su:" << probation << "nam";
-    qDebug() << "-----------------------";
+
+void ProbationerStaff::setProbation(float p) { probation = p; }
+float ProbationerStaff::getProbation() { return probation; }
+
+
+void ProbationerStaff::print() {
+    cout << " nhan vien thu  " << endl;
+    Employee::print();
+    cout << "Thoi gian thu viec: " << probation << " Thang" << endl;
+    cout << "---------------------------" << endl;
 }

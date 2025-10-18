@@ -1,29 +1,17 @@
-#include <QCoreApplication>
-#include "administrativestaff.h"
-#include "probationerstaff.h"
-#include "productionworker.h"
+#include "AdministrativeStaff.h"
+#include "ProbationerStaff.h"
+#include "ProductionWorker.h"
 
 int main(int argc, char *argv[])
 {
-    QCoreApplication a(argc, argv);
+    AdministrativeStaff a(1, (char*)"Nguyen", (char*)"An", 1985,(char*)"Ha Noi", (char*)"0901234567",(char*)"Ke Toan", (char*)"Tai Chinh",12000000, 1500000, 10);
+    a.print();
 
-    // Tạo ba đối tượng nhân sự
-    AdministrativeStaff nvhc(1, "Nguyen", "Anh Tu", 1990,
-                             "20 Tang Nhon Phu", "0902880088", "Programmer",
-                             "IT", 30000000, 300000, "3 nam");
+    ProbationerStaff b(2, (char*)"Tran", (char*)"Binh", 1999,(char*)"Da Nang", (char*)"0908889999",(char*)"Nhan Vien", (char*)"Kinh Doanh",8000000, 500000, 3);
+    b.print();
 
-    ProbationerStaff nvts(2, "Huynh", "Tan Phat", 1995,
-                          "21 Tang Nhon Phu", "0845550555", "Programmer",
-                          "IT", 5000000, 100000, 1.5);
+    ProductionWorker c(3, (char*)"Le", (char*)"Cuong", 1990,(char*)"HCM", (char*)"0988776655",(char*)"Cong Nhan", (char*)"Phan Xuong A",10000000, 1200000, 2.5);
+    c.print();
 
-    ProductionWorker ncsx(3, "Tran", "Nhat Nam", 1996,
-                          "22 Tang Nhon Phu", "0877990099", "Programmer",
-                          "IT", 20000000, 200000, 2.34);
-
-    // In thông tin của ba đối tượng
-    nvhc.print();
-    nvts.print();
-    ncsx.print();
-
-    return a.exec();
+    return 0;
 }

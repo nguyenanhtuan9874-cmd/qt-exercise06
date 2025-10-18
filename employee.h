@@ -1,53 +1,62 @@
 #ifndef EMPLOYEE_H
 #define EMPLOYEE_H
 
-#include <QString>
-
-class Employee
-{
+#include <iostream>
+#include <cstring>
+using namespace std;
+class Employee {
 protected:
     int id;
-    QString last_name;
-    QString first_name;
+    char last_name[20];
+    char first_name[20];
     int year_of_birth;
-    QString address;
-    QString phone;
-    QString job;
-    QString department;
+    char address[255];
+    char phone[15];
+    char job[20];
+    char department[20];
     double salary;
     double allowance;
 
 public:
-    Employee(int id, QString last_name, QString first_name, int year_of_birth,
-             QString address, QString phone, QString job, QString department,
-             double salary, double allowance);
 
-    // Getter methods
-    int getId() const;
-    QString getLastName() const;
-    QString getFirstName() const;
-    int getYearOfBirth() const;
-    QString getAddress() const;
-    QString getPhone() const;
-    QString getJob() const;
-    QString getDepartment() const;
-    double getSalary() const;
-    double getAllowance() const;
+    Employee();
+    Employee(int id,
+             char* lastName,
+             char* firstName,
+             int yob,
+             char* addr,
+             char* ph,
+             char* job,
+             char* dept,
+             double salary,
+             double allowance);
 
-    // Setter methods
+
     void setId(int id);
-    void setLastName(QString last_name);
-    void setFirstName(QString first_name);
-    void setYearOfBirth(int year_of_birth);
-    void setAddress(QString address);
-    void setPhone(QString phone);
-    void setJob(QString job);
-    void setDepartment(QString department);
-    void setSalary(double salary);
-    void setAllowance(double allowance);
+    void setLastName(char* last_name);
+    void setFirstName(char* first_name);
+    void setYearOfBirth(int yob);
+    void setAddress(char* addr);
+    void setPhone(char* ph);
+    void setJob(char* job);
+    void setDepartment(char* dept);
+    void setSalary(double s);
+    void setAllowance(double a);
 
-    virtual void print() = 0;
-    virtual ~Employee() {}
+
+    int getId();
+    char* getLastName();
+    char* getFirstName();
+    int getYearOfBirth();
+    char* getAddress();
+    char* getPhone();
+    char* getJob();
+    char* getDepartment();
+    double getSalary();
+    double getAllowance();
+
+
+    void print();
 };
 
 #endif // EMPLOYEE_H

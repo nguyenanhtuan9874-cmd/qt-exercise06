@@ -1,22 +1,31 @@
 #ifndef ADMINISTRATIVESTAFF_H
 #define ADMINISTRATIVESTAFF_H
 
-#include "employee.h"
+#include "Employee.h"
 
-class AdministrativeStaff : public Employee
-{
+class AdministrativeStaff : public Employee {
 private:
-    QString seniority;
+    float seniority;
 
 public:
-    AdministrativeStaff(int id, QString last_name, QString first_name, int year_of_birth,
-                        QString address, QString phone, QString job, QString department,
-                        double salary, double allowance, QString seniority);
+    AdministrativeStaff();
+    AdministrativeStaff(int id,
+                        char* lastName,
+                        char* firstName,
+                        int yob,
+                        char* addr,
+                        char* ph,
+                        char* job,
+                        char* dept,
+                        double salary,
+                        double allowance,
+                        float seniority);
 
-    QString getSeniority() const;
-    void setSeniority(QString seniority);
+    void setSeniority(float s);
+    float getSeniority();
 
-    void print() override;
+    void print();
 };
 
-#endif // ADMINISTRATIVESTAFF_H
+
+#endif

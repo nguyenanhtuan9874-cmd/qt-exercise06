@@ -1,22 +1,30 @@
 #ifndef PROBATIONERSTAFF_H
 #define PROBATIONERSTAFF_H
 
-#include "employee.h"
+#include "Employee.h"
 
-class ProbationerStaff : public Employee
-{
+class ProbationerStaff : public Employee {
 private:
     float probation;
 
 public:
-    ProbationerStaff(int id, QString last_name, QString first_name, int year_of_birth,
-                     QString address, QString phone, QString job, QString department,
-                     double salary, double allowance, float probation);
+    ProbationerStaff();
+    ProbationerStaff(int id,
+                     char* lastName,
+                     char* firstName,
+                     int yob,
+                     char* addr,
+                     char* ph,
+                     char* job,
+                     char* dept,
+                     double salary,
+                     double allowance,
+                     float probation);
 
-    float getProbation() const;
-    void setProbation(float probation);
+    void setProbation(float p);
+    float getProbation();
 
-    void print() override;
+    void print();
 };
 
 #endif // PROBATIONERSTAFF_H

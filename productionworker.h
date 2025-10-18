@@ -1,22 +1,30 @@
 #ifndef PRODUCTIONWORKER_H
 #define PRODUCTIONWORKER_H
 
-#include "employee.h"
+#include "Employee.h"
 
-class ProductionWorker : public Employee
-{
+class ProductionWorker : public Employee {
 private:
     float coefficient;
 
 public:
-    ProductionWorker(int id, QString last_name, QString first_name, int year_of_birth,
-                     QString address, QString phone, QString job, QString department,
-                     double salary, double allowance, float coefficient);
+    ProductionWorker();
+    ProductionWorker(int id,
+                     char* lastName,
+                     char* firstName,
+                     int yob,
+                     char* addr,
+                     char* ph,
+                     char* job,
+                     char* dept,
+                     double salary,
+                     double allowance,
+                     float coefficient);
 
-    float getCoefficient() const;
-    void setCoefficient(float coefficient);
+    void setCoefficient(float c);
+    float getCoefficient();
 
-    void print() override;
+    void print();
 };
 
 #endif // PRODUCTIONWORKER_H
