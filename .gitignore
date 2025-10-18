@@ -1,0 +1,25 @@
+# Build directories
+build/
+release/
+debug/
+
+# Qt Creator files
+*.user
+*.user.*
+
+# Compiled files
+*.o
+*.a
+*.so
+*.dll
+*.exe
+
+# Qt specific
+Makefile
+moc_*
+qrc_*
+ui_*
+
+# OS files
+.DS_Store
+Thumbs.db
